@@ -1,3 +1,3 @@
-# Hopper-Updates
+# Hopper
 
-Archivos de actualización de Hopper: el `Hopper.exe` firmado y `latest.json`.
+Aplicación de escritorio para Windows.
